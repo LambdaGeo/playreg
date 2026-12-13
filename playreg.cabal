@@ -9,7 +9,8 @@ description:
     same matching logic can compute a Bool (accept/reject), an Int
     (count of matching derivations), or a submatch position via the
     Leftmost and LeftLong semirings. See README.md for details.
-license:            NONE
+license:            MIT
+license-file:       LICENSE
 author:             Sergio Costa
 maintainer:         skosta@gmail.com
 build-type:         Simple
